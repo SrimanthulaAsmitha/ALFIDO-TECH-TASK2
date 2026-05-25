@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HOME SCREEN -->
+<div class="container" id="home">
+  <h1>🧠 Web Dev Quiz</h1>
+  <p>Test your knowledge of Web Development</p>
+  <button onclick="startQuiz()">Start Quiz</button>
+</div>
+
+<!-- QUIZ SCREEN -->
+<div class="container hide" id="quizBox">
+
+  <div class="top-bar">
+    <h3 id="progress">1/5</h3>
+    <h3 id="timer">Time: 25:00</h3>
+  </div>
+
+  <h2 id="question">Question</h2>
+
+  <div id="options"></div>
+
+  <button onclick="nextQuestion()">Next</button>
+</div>
+
+<!-- RESULT SCREEN -->
+<div class="container hide" id="resultBox">
+  <h1>🎉 Quiz Completed</h1>
+  <h2 id="score"></h2>
+  <button onclick="restartQuiz()">Restart Quiz</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
